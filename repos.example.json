@@ -1,0 +1,11 @@
+{
+  "example-local": {
+    "type": "local",
+    "path": "/path/to/your/local/repo"
+  },
+  "example-remote": {
+    "type": "remote",
+    "host": "your-remote-host",
+    "path": "/path/to/repo/on/remote"
+  }
+}
